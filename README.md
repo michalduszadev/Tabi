@@ -17,13 +17,13 @@ Open <http://localhost:5173> in your browser.
 
 ## Scripts
 
-| Command | What it does |
-| --- | --- |
-| `npm run dev` | Starts the development server |
-| `npm run build` | Builds the app into `dist` |
-| `npm run preview` | Shows the built app locally |
-| `npm run lint` | Checks the code with oxlint |
-| `npm run format` | Formats files with Prettier |
+| Command                | What it does                             |
+| ---------------------- | ---------------------------------------- |
+| `npm run dev`          | Starts the development server            |
+| `npm run build`        | Builds the app into `dist`               |
+| `npm run preview`      | Shows the built app locally              |
+| `npm run lint`         | Checks the code with oxlint              |
+| `npm run format`       | Formats files with Prettier              |
 | `npm run format:check` | Checks formatting without changing files |
 
 ## Tech stack
